@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEYSIANNE SANTOS - Dinossauros e Ciência</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4f4f4;
+    margin:0;
+    padding:0;
+    color:#222;
+}
+
+header{
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#34495e;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+nav a:focus, input:focus, textarea:focus, button:focus{
+    outline:2px solid yellow;
+}
+
+main{
+    padding:20px;
+    max-width:900px;
+    margin:auto;
+    background:white;
+}
+
+section{
+    margin-bottom:30px;
+}
+
+h1{
+    color:#2c3e50;
+}
+
+img, video{
+    max-width:100%;
+    height:auto;
+    border-radius:8px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input, textarea, button{
+    padding:8px;
+    font-size:1rem;
+}
+
+button{
+    background:#2c3e50;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1a252f;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin-top:20px;
+}
+
+@media (max-width:600px){
+    body{
+        font-size:14px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Projeto de Pesquisa - Dinossauros</h1>
+<h2>Por GEYSIANNE SANTOS</h2>
+</header>
+
+<nav>
+<a href="#conteudo">Conteúdo</a>
+<a href="#midia">Mídia</a>
+<a href="#formulario">Contato</a>
+</nav>
+
+<main>
+
+<section id="conteudo">
+<h1>A ciência conseguiria ressuscitar dinossauros?</h1>
+
+<p>
+No filme Jurassic World e Jurassic Park, os cientistas conseguem recriar dinossauros
+a partir de DNA encontrado em mosquitos fossilizados. Porém, na vida real,
+isso não é possível.
+</p>
+
+<p>
+Segundo cientistas, para clonar um dinossauro seria necessário possuir o
+genoma completo da espécie. O problema é que o DNA se degrada ao longo
+de milhões de anos.
+</p>
+
+<p>
+Apesar disso, a ciência continua estudando os fósseis. As aves modernas
+são descendentes diretas dos dinossauros.
+</p>
+
+<h3>Fonte</h3>
+<p>
+<a href="https://super.abril.com.br/ciencia/a-ciencia-conseguiria-ressuscitar-dinossauros-como-em-jurassic-world/" target="_blank">
+Ver artigo completo
+</a>
+</p>
+</section>
+
+<section id="midia">
+<h2>Conteúdo Multimídia</h2>
+
+<h3>Imagem</h3>
+<img src="https://via.placeholder.com/400" alt="Imagem ilustrativa de dinossauro">
+
+<h3>Vídeo</h3>
+<video controls>
+<source src="video.mp4" type="video/mp4">
+Seu navegador não suporta vídeo.
+</video>
+
+<h3>Áudio</h3>
+<audio controls>
+<source src="audio.mp3" type="audio/mpeg">
+Seu navegador não suporta áudio.
+</audio>
+</section>
+
+<section id="formulario">
+<h2>Formulário de Contato</h2>
+
+<form>
+<label for="nome">Nome:</label>
+<input type="text" id="nome" name="nome" required minlength="3">
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+
+<label for="idade">Idade:</label>
+<input type="number" id="idade" name="idade" min="0" max="120">
+
+<label for="mensagem">Mensagem:</label>
+<textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+<button type="submit">Enviar</button>
+</form>
+
+</section>
+
+</main>
+
+<footer>
+<p>Site educativo criado por GEYSIANNE SANTOS</p>
+</footer>
+
+</body>
+</html>
